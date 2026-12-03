@@ -1,0 +1,241 @@
+{
+  "sound": [
+    {
+      "id": "s1",
+      "unit": "old",
+      "boot": "a",
+      "zone": "N",
+      "span": [
+        8,
+        13
+      ],
+      "energy": 28
+    },
+    {
+      "id": "s2",
+      "unit": "new",
+      "boot": "x",
+      "zone": "S",
+      "span": [
+        10,
+        12
+      ],
+      "energy": 10,
+      "bearing": "east"
+    },
+    {
+      "id": "s0",
+      "unit": "old",
+      "boot": "a",
+      "zone": "N",
+      "span": [
+        4,
+        8
+      ],
+      "energy": 30
+    },
+    {
+      "id": "s3",
+      "unit": "new",
+      "boot": "z",
+      "zone": "W",
+      "span": [
+        12,
+        16
+      ],
+      "energy": 6,
+      "bearing": "west"
+    }
+  ],
+  "clock": [
+    {
+      "unit": "old",
+      "boot": "a",
+      "offset": [
+        -2,
+        2
+      ]
+    },
+    {
+      "unit": "new",
+      "boot": "z",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "unit": "new",
+      "boot": "x",
+      "offset": [
+        -1,
+        1
+      ]
+    }
+  ],
+  "look": [
+    {
+      "id": "w1",
+      "kind": "actual",
+      "field": "east",
+      "at": 9
+    },
+    {
+      "id": "w2",
+      "kind": "background",
+      "zone": "N",
+      "at": 11,
+      "source": "street-cleaning"
+    },
+    {
+      "id": "w3",
+      "kind": "background",
+      "zone": "W",
+      "at": 13,
+      "source": "quiet-reference"
+    },
+    {
+      "id": "w4",
+      "kind": "unoccupied",
+      "field": "west",
+      "at": 13
+    },
+    {
+      "id": "w5",
+      "kind": "background",
+      "zone": "N",
+      "span": [
+        10,
+        12
+      ],
+      "source": "cleaning",
+      "arrived": 16
+    }
+  ],
+  "windows": [
+    {
+      "zone": "N",
+      "wanted": [
+        6,
+        15
+      ],
+      "maxEvents": 1
+    },
+    {
+      "zone": "S",
+      "wanted": [
+        10,
+        18
+      ],
+      "maxEvents": 2
+    },
+    {
+      "zone": "W",
+      "wanted": [
+        12,
+        18
+      ],
+      "maxEvents": 2
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "h1",
+      "zone": "S",
+      "kind": "received",
+      "observed": [
+        "s2"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": "t2",
+      "field": "east",
+      "zone": "N",
+      "at": 14
+    },
+    {
+      "id": "t3",
+      "field": "west",
+      "zone": "W",
+      "at": 14
+    },
+    {
+      "id": "t4",
+      "field": "southeast",
+      "zone": "S",
+      "at": 14,
+      "alternates": [
+        "west"
+      ],
+      "minZones": [
+        "S"
+      ]
+    }
+  ],
+  "acousticSites": [
+    {
+      "zone": "N",
+      "stand": "north",
+      "timebase": "old-a",
+      "aliases": [
+        "east",
+        "southeast"
+      ]
+    },
+    {
+      "zone": "W",
+      "stand": "west",
+      "timebase": "new-z",
+      "aliases": [
+        "west"
+      ]
+    },
+    {
+      "zone": "S",
+      "stand": "south",
+      "timebase": "new-x",
+      "aliases": [
+        "east",
+        "southeast"
+      ]
+    }
+  ],
+  "approvals": [
+    {
+      "id": "v1",
+      "field": "east",
+      "zones": [
+        "N",
+        "S"
+      ],
+      "span": [
+        8,
+        12
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "v2",
+      "field": "southeast",
+      "zones": [
+        "S"
+      ],
+      "span": [
+        13,
+        16
+      ],
+      "status": "requested"
+    },
+    {
+      "id": "v3",
+      "zone": "S",
+      "kind": "narrow-window-agreed",
+      "span": [
+        15,
+        18
+      ]
+    }
+  ]
+}
